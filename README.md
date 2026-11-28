@@ -2,6 +2,8 @@
 <h1>Tikchat - rs</h1>
 
 <p><strong> Tikchat-rs A simple live chat within your terminal, view chats, gifts, follows, and new viewers joining. </strong> </p>
+
+<img src="tikchat-rs.jpg" alt="Obscat Logo" width="200">
 </div>
 
 ---
