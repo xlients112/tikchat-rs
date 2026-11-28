@@ -1,0 +1,11 @@
+[package]
+name = "tikchat-rs"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.6.10", features = ["derive"] }
+colored = "3.1.1"
+piratetok-live-rs = "0.5.0"
+ratatui = "0.30.2"
+tokio = "1.54.1"
