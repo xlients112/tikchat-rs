@@ -10,6 +10,15 @@ To usage tikchat-rs, you can run this command:
 ```bash
 tikchat-rs --username yourtiktokusername
 ```
+---
 
 ### Instalation
-Download at release pages.
+Download at release pages, extract and move in your binary folder.
+
+---
+### Build
+
+Build using cargo in your device.
+```bash
+cargo install --git https://github.com/xlients112/tikchat-rs
+```
