@@ -3,7 +3,7 @@
 
 <p><strong> Tikchat-rs A simple live chat within your terminal, view chats, gifts, follows, and new viewers joining. </strong> </p>
 
-<img src="tikchat-rs.jpg" alt="Obscat Logo" width="90%">
+<img src="tikchat-rs.jpg" alt="Obscat Logo" width="75%">
 </div>
 
 ---
