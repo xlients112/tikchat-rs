@@ -1,6 +1,8 @@
-### Tikchat - rs
+<div align="center">
+<h1>Tikchat - rs</h1>
 
-Tikchat-rs A simple live chat within your terminal, view chats, gifts, follows, and new viewers joining.
+<p><strong> Tikchat-rs A simple live chat within your terminal, view chats, gifts, follows, and new viewers joining. </strong> </p>
+</div>
 
 ---
 

@@ -5,6 +5,7 @@ edition = "2024"
 
 [dependencies]
 clap = { version = "4.6.10", features = ["derive"] }
+openssl = { version = "0.10", features = ["vendored"] }
 colored = "3.1.1"
 piratetok-live-rs = "0.5.0"
 ratatui = "0.30.2"
